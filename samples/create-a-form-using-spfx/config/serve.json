@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "initialPage": "https://{tenantDomain}/sites/SPGuides/SitePages/SPGDemo-spfx-form.aspx",
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenantDomain}/sites/SPGuides/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "f88b794d-8c66-48d4-8c59-94c8a172b7ae",
+        "PageType": 8,
+        "RootFolder": "/sites/SPGuides/Lists/SPGDemoHardwareRequests",
+        "properties": {
+          "heading": "Hardware request"
+        }
+      }
+    },
+    "equipmentRequestForm_NewForm": {
+      "pageUrl": "https://{tenantDomain}/sites/SPGuides/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "f88b794d-8c66-48d4-8c59-94c8a172b7ae",
+        "PageType": 8,
+        "RootFolder": "/sites/SPGuides/Lists/SPGDemoHardwareRequests",
+        "properties": {
+          "heading": "Hardware request"
+        }
+      }
+    },
+    "equipmentRequestForm_EditForm": {
+      "pageUrl": "https://{tenantDomain}/sites/SPGuides/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "f88b794d-8c66-48d4-8c59-94c8a172b7ae",
+        "PageType": 6,
+        "RootFolder": "/sites/SPGuides/Lists/SPGDemoHardwareRequests",
+        "ID": 6,
+        "properties": {
+          "heading": "Hardware request"
+        }
+      }
+    },
+    "equipmentRequestForm_ViewForm": {
+      "pageUrl": "https://{tenantDomain}/sites/SPGuides/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "f88b794d-8c66-48d4-8c59-94c8a172b7ae",
+        "PageType": 4,
+        "RootFolder": "/sites/SPGuides/Lists/SPGDemoHardwareRequests",
+        "ID": 6,
+        "properties": {
+          "heading": "Hardware request"
+        }
+      }
+    }
+  }
+}

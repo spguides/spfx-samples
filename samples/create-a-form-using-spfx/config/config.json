@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "equipment-request-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/equipmentRequest/EquipmentRequestWebPart.js",
+          "manifest": "./src/webparts/equipmentRequest/EquipmentRequestWebPart.manifest.json"
+        }
+      ]
+    },
+    "equipment-request-form-form-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/equipmentRequestForm/EquipmentRequestFormFormCustomizer.js",
+          "manifest": "./src/extensions/equipmentRequestForm/EquipmentRequestFormFormCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "EquipmentRequestWebPartStrings": "lib/webparts/equipmentRequest/loc/{locale}.js",
+    "EquipmentRequestFormFormCustomizerStrings": "lib/extensions/equipmentRequestForm/loc/{locale}.js"
+  }
+}
