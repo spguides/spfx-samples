@@ -1,0 +1,49 @@
+.weatherForecast {
+  max-width: 760px;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.subTitle {
+  margin: 24px 0 4px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.updated {
+  margin: 0 0 12px;
+  color: #605e5c;
+}
+
+.periods {
+  width: 100%;
+  margin-bottom: 12px;
+  border-collapse: collapse;
+
+  th, td {
+    padding: 6px 8px;
+    text-align: left;
+    border-bottom: 1px solid #edebe9;
+  }
+
+  th {
+    background: #f3f2f1;
+  }
+}
+
+.send {
+  margin: 8px 0;
+}
+
+.json {
+  padding: 8px;
+  background: #f3f2f1;
+  white-space: pre-wrap;
+}

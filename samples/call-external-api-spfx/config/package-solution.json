@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-external-api-client-side-solution",
+    "id": "96e48dcc-0e7c-47ca-91f8-c5fdb90a8f57",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "webApiPermissionRequests": [
+      {
+        "resource": "SPGuides Orders API",
+        "scope": "user_impersonation"
+      }
+    ],
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-external-api description"
+      },
+      "longDescription": {
+        "default": "spg-external-api description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-external-api Feature",
+        "description": "The feature that activates elements of the spg-external-api solution.",
+        "id": "bee0ce95-ca7a-4819-a2a5-2b81ad6b8027",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-external-api.sppkg"
+  }
+}

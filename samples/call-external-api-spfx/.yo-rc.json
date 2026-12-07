@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-external-api",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "WeatherForecast",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "spg-external-api",
+    "libraryId": "96e48dcc-0e7c-47ca-91f8-c5fdb90a8f57",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-external-api description",
+    "skipFeatureDeployment": true
+  }
+}
