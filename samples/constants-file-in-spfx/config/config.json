@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "orders-overview-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/ordersOverview/OrdersOverviewWebPart.js",
+          "manifest": "./src/webparts/ordersOverview/OrdersOverviewWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "OrdersOverviewWebPartStrings": "lib/webparts/ordersOverview/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-constants",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "OrdersOverview",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "spg-constants",
+    "libraryId": "faca3508-6cd7-496e-893d-cd20ff2e09ea",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-constants description",
+    "skipFeatureDeployment": true
+  }
+}
