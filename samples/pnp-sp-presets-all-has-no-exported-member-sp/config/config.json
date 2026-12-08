@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "pnp-products-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pnpProducts/PnpProductsWebPart.js",
+          "manifest": "./src/webparts/pnpProducts/PnpProductsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PnpProductsWebPartStrings": "lib/webparts/pnpProducts/loc/{locale}.js"
+  }
+}

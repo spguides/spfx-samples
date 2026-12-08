@@ -1,0 +1,27 @@
+.listDropdown {
+  color: var(--bodyText);
+
+  .method {
+    font-size: 14px;
+    color: #605e5c;
+  }
+
+  .details {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 6px 12px;
+    margin: 20px 0 0;
+    padding: 16px;
+    max-width: 520px;
+    border-left: 4px solid #0078d4;
+    background: #f3f9fd;
+
+    dt {
+      font-weight: 600;
+    }
+
+    dd {
+      margin: 0;
+    }
+  }
+}

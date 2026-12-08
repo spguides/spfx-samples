@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-script-editor",
+    "environment": "spo",
+    "skipFeatureDeployment": false,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "ScriptEditor",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-script-editor",
+    "libraryId": "3ced0ab9-be5d-4654-b7e7-1e55f9b010ff",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-script-editor description",
+    "isDomainIsolated": false
+  }
+}

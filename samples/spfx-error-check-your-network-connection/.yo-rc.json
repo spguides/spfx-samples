@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-add-app-error",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "AddAppCheck",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-add-app-error",
+    "libraryId": "a81fd788-2812-4bff-9d1c-610767637697",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-add-app-error description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

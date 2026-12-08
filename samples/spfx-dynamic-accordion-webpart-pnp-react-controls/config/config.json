@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "spg-accordion-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/spgAccordion/SpgAccordionWebPart.js",
+          "manifest": "./src/webparts/spgAccordion/SpgAccordionWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SpgAccordionWebPartStrings": "lib/webparts/spgAccordion/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-add-app-error",
+    "id": "a81fd788-2812-4bff-9d1c-610767637697",
+    "version": "1.0.1.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SPGuides test web part for the Couldn't add this app error"
+      },
+      "longDescription": {
+        "default": "SPGuides test web part for the Couldn't add this app error"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-add-app-error Feature",
+        "description": "The feature that activates elements of the spg-add-app-error solution.",
+        "id": "a7f3ce30-2e0c-468c-b115-0bf3182b25d7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-add-app-error.sppkg"
+  }
+}

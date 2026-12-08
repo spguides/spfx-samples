@@ -1,0 +1,50 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-graph-api",
+    "id": "f9677f67-9e48-4860-954d-152b8604971c",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Sites.Read.All"
+      }
+    ],
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Microsoft Graph profile and site lists web part"
+      },
+      "longDescription": {
+        "default": "Calls Microsoft Graph with MSGraphClientV3 to show the signed-in user profile, photo and the lists on the current site."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-graph-api Feature",
+        "description": "The feature that activates elements of the spg-graph-api solution.",
+        "id": "8ef34fe0-311c-4d01-adc2-b4b3f810eab8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-graph-api.sppkg"
+  }
+}

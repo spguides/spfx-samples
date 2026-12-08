@@ -1,0 +1,26 @@
+.modalPopup {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+
+  h2 {
+    margin: 0 0 12px;
+  }
+}
+
+.grid {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 2px solid #c8c6c4;
+  }
+
+  td {
+    padding: 4px 8px;
+    border-bottom: 1px solid #edebe9;
+  }
+}

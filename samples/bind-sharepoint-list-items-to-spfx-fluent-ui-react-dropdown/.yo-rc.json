@@ -1,0 +1,23 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-list-dropdown",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "ListDropdown",
+    "componentDescription": "Fluent UI Dropdown bound to SharePoint list items",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-list-dropdown",
+    "libraryId": "96da5717-6345-4d01-aa8e-0005ea13df4d",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-list-dropdown description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

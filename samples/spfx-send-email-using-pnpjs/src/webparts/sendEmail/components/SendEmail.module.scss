@@ -1,0 +1,13 @@
+.sendEmail {
+  max-width: 640px;
+  padding: 16px;
+  border: 1px solid "[theme:neutralLight, default: #edebe9]";
+  border-radius: 4px;
+  color: "[theme:bodyText, default: #323130]";
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+}

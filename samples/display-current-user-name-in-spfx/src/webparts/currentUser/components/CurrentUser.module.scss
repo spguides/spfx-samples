@@ -1,0 +1,30 @@
+.currentUser {
+  padding: 16px;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+
+  h3 {
+    margin: 20px 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+}
+
+.details {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 560px;
+
+  th,
+  td {
+    padding: 6px 10px;
+    border-bottom: 1px solid #edebe9;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  th {
+    width: 190px;
+    font-weight: 600;
+  }
+}

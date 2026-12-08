@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "filter-orders-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/filterOrders/FilterOrdersWebPart.js",
+          "manifest": "./src/webparts/filterOrders/FilterOrdersWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FilterOrdersWebPartStrings": "lib/webparts/filterOrders/loc/{locale}.js"
+  }
+}

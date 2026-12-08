@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "orders-table-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/ordersTable/OrdersTableWebPart.js",
+          "manifest": "./src/webparts/ordersTable/OrdersTableWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "OrdersTableWebPartStrings": "lib/webparts/ordersTable/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-graph-api",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "GraphProfile",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-graph-api",
+    "libraryId": "f9677f67-9e48-4860-954d-152b8604971c",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-graph-api description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

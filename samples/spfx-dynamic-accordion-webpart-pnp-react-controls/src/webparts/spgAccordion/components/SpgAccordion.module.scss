@@ -1,0 +1,38 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.spgAccordion {
+  color: "[theme:bodyText, default: #323130]";
+
+  .heading {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+
+  .item {
+    border-bottom: 1px solid "[theme:neutralLight, default: #edebe9]";
+
+    button {
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+
+  .answer {
+    padding: 4px 12px 12px 32px;
+    line-height: 1.5;
+
+    p {
+      margin: 0 0 8px;
+    }
+  }
+
+  .category {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    background: "[theme:themeLighter, default: #deecf9]";
+    color: "[theme:themeDarker, default: #004578]";
+  }
+}

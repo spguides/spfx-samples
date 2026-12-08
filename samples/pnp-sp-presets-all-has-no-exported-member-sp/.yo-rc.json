@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-pnpjs-imports",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "PnpProducts",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-pnpjs-imports",
+    "libraryId": "2583307d-52fc-4708-9202-b6f33190dc2d",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-pnpjs-imports description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

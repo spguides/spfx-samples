@@ -1,0 +1,12 @@
+<!-- Classic Script Editor style: inline onclick attribute (blocked by CSP on modern pages) -->
+<button type="button" onclick="alert('Hello from the classic Script Editor!')">Old way: onclick</button>
+
+<!-- Modern way: same button wired up from a script block -->
+<button type="button" id="spg-hello">New way: addEventListener</button>
+<p id="spg-hello-result"></p>
+
+<script>
+  document.getElementById('spg-hello').addEventListener('click', function () {
+    document.getElementById('spg-hello-result').textContent = 'Clicked at ' + new Date().toLocaleTimeString('en-US');
+  });
+</script>

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenantDomain}/sites/SPGuides/SitePages/SPGDemo-app-customizer.aspx",
+      "customActions": {
+        "a936356a-6474-42fc-a466-72a0f02a5b01": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "message": "Open enrollment for 2026 benefits closes on 11/14/2026.",
+            "linkText": "Review your benefits",
+            "linkUrl": "/sites/SPGuides/SitePages/SPGDemo-app-customizer-benefits.aspx",
+            "footerText": "Questions? Contact the IT Help Desk"
+          }
+        }
+      }
+    },
+    "announcementBar": {
+      "pageUrl": "https://{tenantDomain}/sites/SPGuides/SitePages/SPGDemo-app-customizer.aspx",
+      "customActions": {
+        "a936356a-6474-42fc-a466-72a0f02a5b01": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "message": "Open enrollment for 2026 benefits closes on 11/14/2026.",
+            "linkText": "Review your benefits",
+            "linkUrl": "/sites/SPGuides/SitePages/SPGDemo-app-customizer-benefits.aspx",
+            "footerText": "Questions? Contact the IT Help Desk"
+          }
+        }
+      }
+    }
+  }
+}

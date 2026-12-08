@@ -1,0 +1,20 @@
+.scriptEditor {
+  color: "[theme:bodyText, default: #323130]";
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.placeholder {
+  padding: 24px;
+  text-align: center;
+  border: 1px dashed "[theme:neutralTertiary, default: #a19f9d]";
+  border-radius: 4px;
+
+  p {
+    margin: 0 0 12px;
+  }
+}

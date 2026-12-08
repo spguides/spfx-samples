@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-orders-table-client-side-solution",
+    "id": "8f2d2879-014c-461b-beb6-e92e2461ff1b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Shows SharePoint list items in a sortable Fluent UI DetailsList (SPGuides demo)."
+      },
+      "longDescription": {
+        "default": "Shows SharePoint list items in a sortable Fluent UI DetailsList (SPGuides demo)."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-orders-table Feature",
+        "description": "The feature that activates elements of the spg-orders-table solution.",
+        "id": "99c57026-5b4a-42dc-b54f-79d1a59d41af",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-orders-table.sppkg"
+  }
+}

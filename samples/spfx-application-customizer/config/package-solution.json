@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-app-customizer-client-side-solution",
+    "id": "21e09692-4e29-437f-aaa0-de333adaf377",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SPGuides announcement bar and footer (Application Customizer)"
+      },
+      "longDescription": {
+        "default": "Adds an announcement bar to the Top placeholder and a footer with office clocks to the Bottom placeholder of modern SharePoint pages."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "SPGuides Announcement Bar - custom action",
+        "description": "Deploys a custom action with ClientSideComponentId association",
+        "id": "9975ca2b-7e4e-4838-b050-384ae3713b9f",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml",
+            "ClientSideInstance.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-app-customizer.sppkg"
+  }
+}

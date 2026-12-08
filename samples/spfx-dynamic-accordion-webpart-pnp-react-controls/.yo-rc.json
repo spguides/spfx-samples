@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-accordion",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "SpgAccordion",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-accordion",
+    "libraryId": "64c3c360-3384-4284-8c5c-9c8c941a611a",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-accordion description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

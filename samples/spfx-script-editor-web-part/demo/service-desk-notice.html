@@ -1,0 +1,35 @@
+<style>
+  .spg-notice { border-left: 6px solid #0f6cbd; background: #eef6fc; padding: 16px 20px; border-radius: 4px; }
+  .spg-notice h3 { margin: 0 0 8px; color: #0f6cbd; font-size: 18px; }
+  .spg-notice p { margin: 4px 0; }
+  .spg-clock { font-size: 26px; font-weight: 600; }
+  .spg-open { color: #107c10; font-weight: 600; }
+  .spg-closed { color: #c50f1f; font-weight: 600; }
+</style>
+
+<div class="spg-notice">
+  <h3>IT Service Desk hours</h3>
+  <p>We're here Monday to Friday, 8:00 AM to 6:00 PM Eastern Time.</p>
+  <p>Time in New York: <span id="spg-clock" class="spg-clock">--:--:--</span></p>
+  <p>Status: <span id="spg-status">checking...</span></p>
+</div>
+
+<script>
+  var clock = document.getElementById('spg-clock');
+  var status = document.getElementById('spg-status');
+
+  function tick() {
+    if (!document.body.contains(clock)) { clearInterval(timer); return; } // web part removed or edited
+    var now = new Date();
+    clock.textContent = now.toLocaleTimeString('en-US', { timeZone: 'America/New_York' });
+
+    var day = now.toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'short' });
+    var hour = Number(now.toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }));
+    var open = ['Sat', 'Sun'].indexOf(day) === -1 && hour >= 8 && hour < 18;
+    status.textContent = open ? 'Open now' : 'Closed - leave a ticket and we will reply next business day';
+    status.className = open ? 'spg-open' : 'spg-closed';
+  }
+
+  var timer = setInterval(tick, 1000);
+  tick();
+</script>

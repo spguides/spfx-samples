@@ -1,0 +1,23 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-orders-table",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "OrdersTable",
+    "componentDescription": "Shows SPGDemo Orders in a Fluent UI DetailsList",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-orders-table",
+    "libraryId": "8f2d2879-014c-461b-beb6-e92e2461ff1b",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-orders-table description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

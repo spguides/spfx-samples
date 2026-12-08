@@ -1,0 +1,54 @@
+// Theme tokens pick up the site's theme colors at runtime, with a default for local builds.
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-height: 40px;
+  padding: 8px 24px;
+  background-color: "[theme:themePrimary, default:#0078d4]";
+  color: "[theme:white, default:#ffffff]";
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.message {
+  text-align: left;
+}
+
+.link {
+  color: "[theme:white, default:#ffffff]";
+  text-decoration: underline;
+  font-weight: 600;
+
+  &:hover,
+  &:focus {
+    color: "[theme:white, default:#ffffff]";
+    text-decoration: none;
+  }
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 16px;
+  background-color: "[theme:neutralLighter, default:#f3f2f1]";
+  color: "[theme:neutralPrimary, default:#323130]";
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: "[theme:neutralLight, default:#edebe9]";
+  font-size: 13px;
+}
+
+.site {
+  font-weight: 600;
+}
+
+.clocks {
+  white-space: pre;
+}

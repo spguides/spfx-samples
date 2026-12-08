@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="SPGuides Announcement Bar"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="a936356a-6474-42fc-a466-72a0f02a5b01"
+        ClientSideComponentProperties="{&quot;message&quot;:&quot;Open enrollment for 2026 benefits closes on 11/14/2026.&quot;,&quot;linkText&quot;:&quot;Review your benefits&quot;,&quot;linkUrl&quot;:&quot;/sites/SPGuides/SitePages/SPGDemo-app-customizer-benefits.aspx&quot;,&quot;footerText&quot;:&quot;Questions? Contact the IT Help Desk&quot;}">
+    </CustomAction>
+</Elements>

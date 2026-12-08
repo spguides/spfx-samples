@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-send-email",
+    "environment": "spo",
+    "skipFeatureDeployment": false,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "SendEmail",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-send-email",
+    "libraryId": "956eb18a-191e-4449-8a5a-ff8d5fd0c19b",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-send-email description",
+    "isDomainIsolated": false
+  }
+}

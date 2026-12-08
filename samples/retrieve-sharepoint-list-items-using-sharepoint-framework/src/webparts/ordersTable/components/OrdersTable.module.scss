@@ -1,0 +1,22 @@
+.ordersTable {
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.count {
+  font-size: 13px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+}

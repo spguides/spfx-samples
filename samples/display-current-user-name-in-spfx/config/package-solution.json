@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-current-user-client-side-solution",
+    "id": "4d634cbf-600f-45d2-9b18-4842a729e1e5",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read"
+      }
+    ],
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Welcome message with the current user's details"
+      },
+      "longDescription": {
+        "default": "Shows the signed-in user from pageContext, SharePoint REST and Microsoft Graph /me"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-current-user Feature",
+        "description": "The feature that activates elements of the spg-current-user solution.",
+        "id": "69a10bee-b3e3-4f76-b9f4-7f6bc0281bb9",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-current-user.sppkg"
+  }
+}

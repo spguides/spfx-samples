@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-filter-items-client-side-solution",
+    "id": "0c187923-c89d-4e3a-8604-2d40c0ca1bbf",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-filter-items description"
+      },
+      "longDescription": {
+        "default": "spg-filter-items description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-filter-items Feature",
+        "description": "The feature that activates elements of the spg-filter-items solution.",
+        "id": "7bfed259-4db0-41a3-aad6-113ce1fb8f46",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-filter-items.sppkg"
+  }
+}

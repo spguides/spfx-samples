@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-modal-popup",
+    "environment": "spo",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "ModalPopup",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-modal-popup",
+    "libraryId": "55b6403b-61e0-4257-abd9-4611ab24f9c5",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-modal-popup description",
+    "isDomainIsolated": false
+  }
+}

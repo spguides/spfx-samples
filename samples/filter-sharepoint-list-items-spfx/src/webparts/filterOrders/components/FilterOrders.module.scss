@@ -1,0 +1,33 @@
+.filterOrders {
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.tabs {
+  margin-top: 12px;
+}
+
+.form {
+  padding: 12px 0;
+}
+
+.query {
+  display: block;
+  margin: 8px 0;
+  padding: 8px 12px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-size: 13px;
+  background: "[theme:neutralLighter, default: #f3f2f1]";
+}
+
+.count {
+  margin: 8px 0 0;
+  font-weight: 600;
+}

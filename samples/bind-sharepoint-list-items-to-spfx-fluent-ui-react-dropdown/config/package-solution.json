@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-list-dropdown",
+    "id": "96da5717-6345-4d01-aa8e-0005ea13df4d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Sites.Read.All"
+      }
+    ],
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Fluent UI Dropdown bound to SharePoint list items (PnPjs, SPHttpClient, Graph)"
+      },
+      "longDescription": {
+        "default": "Fluent UI Dropdown bound to SharePoint list items (PnPjs, SPHttpClient, Graph)"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-list-dropdown Feature",
+        "description": "The feature that activates elements of the spg-list-dropdown solution.",
+        "id": "3f203f3f-c6df-490c-b99d-2870687a0d95",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-list-dropdown.sppkg"
+  }
+}

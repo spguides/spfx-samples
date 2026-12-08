@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "list-dropdown-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/listDropdown/ListDropdownWebPart.js",
+          "manifest": "./src/webparts/listDropdown/ListDropdownWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ListDropdownWebPartStrings": "lib/webparts/listDropdown/loc/{locale}.js"
+  }
+}

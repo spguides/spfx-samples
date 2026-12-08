@@ -1,0 +1,23 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-app-customizer",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer",
+    "componentName": "AnnouncementBar",
+    "componentDescription": "Header announcement bar and footer for SPGuides pages",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-app-customizer",
+    "libraryId": "21e09692-4e29-437f-aaa0-de333adaf377",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-app-customizer description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

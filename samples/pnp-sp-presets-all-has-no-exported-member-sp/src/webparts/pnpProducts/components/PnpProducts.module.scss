@@ -1,0 +1,23 @@
+.pnpProducts {
+  color: var(--bodyText);
+
+  h2 {
+    margin: 0 0 4px;
+  }
+
+  .table {
+    border-collapse: collapse;
+    width: 100%;
+
+    th,
+    td {
+      border-bottom: 1px solid #edebe9;
+      padding: 8px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #f3f2f1;
+    }
+  }
+}

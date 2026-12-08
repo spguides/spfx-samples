@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-modal-popup-client-side-solution",
+    "id": "55b6403b-61e0-4257-abd9-4611ab24f9c5",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-modal-popup description"
+      },
+      "longDescription": {
+        "default": "spg-modal-popup description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-modal-popup Feature",
+        "description": "The feature that activates elements of the spg-modal-popup solution.",
+        "id": "af581917-b2a9-4f71-bcc3-31aac0deafa6",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-modal-popup.sppkg"
+  }
+}

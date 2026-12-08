@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-script-editor-client-side-solution",
+    "id": "3ced0ab9-be5d-4654-b7e7-1e55f9b010ff",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-script-editor description"
+      },
+      "longDescription": {
+        "default": "spg-script-editor description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-script-editor Feature",
+        "description": "The feature that activates elements of the spg-script-editor solution.",
+        "id": "c598c461-514f-400d-93a5-f524b193fb8b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-script-editor.sppkg"
+  }
+}

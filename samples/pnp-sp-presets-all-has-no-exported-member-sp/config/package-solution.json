@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-pnpjs-imports-client-side-solution",
+    "id": "2583307d-52fc-4708-9202-b6f33190dc2d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-pnpjs-imports description"
+      },
+      "longDescription": {
+        "default": "spg-pnpjs-imports description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-pnpjs-imports Feature",
+        "description": "The feature that activates elements of the spg-pnpjs-imports solution.",
+        "id": "9b8906b1-6a95-4896-bfc3-e68d24d0bbbb",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-pnpjs-imports.sppkg"
+  }
+}

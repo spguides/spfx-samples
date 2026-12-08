@@ -1,0 +1,23 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-current-user",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "CurrentUser",
+    "componentDescription": "Shows a Welcome message and the current user's details",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-current-user",
+    "libraryId": "4d634cbf-600f-45d2-9b18-4842a729e1e5",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-current-user description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}

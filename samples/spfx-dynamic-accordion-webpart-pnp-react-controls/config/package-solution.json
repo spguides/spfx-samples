@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-accordion-client-side-solution",
+    "id": "64c3c360-3384-4284-8c5c-9c8c941a611a",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "SPG Accordion: FAQ accordion web part that reads a SharePoint list (PnP Accordion control)."
+      },
+      "longDescription": {
+        "default": "SPG Accordion: FAQ accordion web part that reads a SharePoint list (PnP Accordion control)."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-accordion Feature",
+        "description": "The feature that activates elements of the spg-accordion solution.",
+        "id": "de7677b6-e53e-4675-840e-16fbeb27678a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-accordion.sppkg"
+  }
+}

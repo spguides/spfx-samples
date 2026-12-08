@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-filter-items",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "FilterOrders",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "spg-filter-items",
+    "libraryId": "0c187923-c89d-4e3a-8604-2d40c0ca1bbf",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-filter-items description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}
