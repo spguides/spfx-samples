@@ -1,0 +1,23 @@
+.orderSummary {
+  font-family: inherit;
+  color: var(--bodyText, #323130);
+
+  h2 {
+    margin: 0 0 4px;
+  }
+}
+
+.table {
+  border-collapse: collapse;
+  min-width: 360px;
+
+  th, td {
+    border-bottom: 1px solid #edebe9;
+    padding: 6px 12px;
+    text-align: left;
+  }
+}
+
+.error {
+  color: #a4262c;
+}

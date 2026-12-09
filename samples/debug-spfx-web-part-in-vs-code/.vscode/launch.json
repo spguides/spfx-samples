@@ -1,0 +1,58 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SharePoint page (Edge)",
+      "type": "msedge",
+      "request": "launch",
+      "url": "https://${env:SPFX_SERVE_TENANT_DOMAIN}/sites/SPGuides/SitePages/SPGDemo-debug-vscode.aspx?loadSPFX=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "webpack:///.././src/*": "${webRoot}/src/*",
+        "webpack:///../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../../src/*": "${webRoot}/src/*"
+      },
+      "resolveSourceMapLocations": [
+        "https://localhost:4321/**"
+      ]
+    },
+    {
+      "name": "SharePoint page (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "https://${env:SPFX_SERVE_TENANT_DOMAIN}/sites/SPGuides/SitePages/SPGDemo-debug-vscode.aspx?loadSPFX=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "webpack:///.././src/*": "${webRoot}/src/*",
+        "webpack:///../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../../src/*": "${webRoot}/src/*"
+      },
+      "resolveSourceMapLocations": [
+        "https://localhost:4321/**"
+      ]
+    },
+    {
+      "name": "Attach to Edge (port 9222)",
+      "type": "msedge",
+      "request": "attach",
+      "port": 9222,
+      "address": "127.0.0.1",
+      "urlFilter": "*SPGDemo-debug-vscode*",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "webpack:///.././src/*": "${webRoot}/src/*",
+        "webpack:///../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../../src/*": "${webRoot}/src/*"
+      },
+      "resolveSourceMapLocations": [
+        "https://localhost:4321/**"
+      ]
+    }
+  ]
+}

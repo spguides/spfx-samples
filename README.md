@@ -5,6 +5,7 @@ Each folder in `samples/` is a complete, tested SPFx solution for one tutorial.
 
 | Sample | Tutorial |
 |---|---|
+| [debug-spfx-web-part-in-vs-code](samples/debug-spfx-web-part-in-vs-code) | [How to Debug an SPFx Web Part in Visual Studio Code](https://www.spguides.com/debug-spfx-web-part-in-vs-code/) |
 | [create-a-form-using-spfx](samples/create-a-form-using-spfx) | [How to Create a Form Using SPFx](https://www.spguides.com/create-a-form-using-spfx/) |
 | [call-external-api-spfx](samples/call-external-api-spfx) | [How to Call an External REST API in SPFx](https://www.spguides.com/call-external-api-spfx/) |
 | [constants-file-in-spfx](samples/constants-file-in-spfx) | [Constants File in SPFx](https://www.spguides.com/constants-file-in-spfx/) |

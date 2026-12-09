@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-debug-vscode-client-side-solution",
+    "id": "7eec6eb7-4378-4032-9d17-1f6a390a1b4b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-debug-vscode description"
+      },
+      "longDescription": {
+        "default": "spg-debug-vscode description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-debug-vscode Feature",
+        "description": "The feature that activates elements of the spg-debug-vscode solution.",
+        "id": "c4fa1764-a277-407c-b10a-f2320b6c1c12",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-debug-vscode.sppkg"
+  }
+}
