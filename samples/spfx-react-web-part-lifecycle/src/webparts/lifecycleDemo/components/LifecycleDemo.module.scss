@@ -1,0 +1,48 @@
+.lifecycleDemo {
+  color: "[theme:bodyText, default: #323130]";
+  font-size: 14px;
+
+  &.dark {
+    color: "[theme:bodyText, default: #f3f2f1]";
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  button {
+    margin-left: auto;
+    padding: 4px 12px;
+    cursor: pointer;
+  }
+}
+
+.log {
+  width: 100%;
+  border-collapse: collapse;
+
+  th,
+  td {
+    text-align: left;
+    padding: 4px 8px;
+    border-bottom: 1px solid #edebe9;
+  }
+
+  th {
+    background: #f3f2f1;
+    font-weight: 600;
+  }
+}
+
+.react td {
+  background: #eff6fc;
+}
