@@ -1,0 +1,38 @@
+.orderHealth {
+  max-width: 720px;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+
+  h2 {
+    margin: 0 0 0.5em;
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 140px;
+  border: 1px solid #edebe9;
+  border-radius: 4px;
+  padding: 12px;
+
+  strong {
+    display: block;
+    font-size: 24px;
+  }
+}
+
+.warning {
+  margin-top: 12px;
+  color: #a4262c;
+}
+
+.error {
+  padding: 1em;
+  color: #a4262c;
+}

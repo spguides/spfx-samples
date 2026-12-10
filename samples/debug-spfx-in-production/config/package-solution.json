@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-debug-production-client-side-solution",
+    "id": "f17ae239-5311-40d5-86f9-aceb22867160",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-debug-production description"
+      },
+      "longDescription": {
+        "default": "spg-debug-production description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-debug-production Feature",
+        "description": "The feature that activates elements of the spg-debug-production solution.",
+        "id": "57a8877c-2ad2-4643-bd61-42dfc7a83b6d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-debug-production.sppkg"
+  }
+}
