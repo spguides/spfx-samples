@@ -1,0 +1,51 @@
+.projectTracker {
+  color: var(--bodyText);
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card {
+  border: 1px solid var(--neutralLight, #edebe9);
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 13px;
+
+  span {
+    display: block;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--themePrimary, #0078d4);
+  }
+}
+
+.overdue span {
+  color: #a4262c;
+}
+
+.button {
+  background: var(--themePrimary, #0078d4);
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.error {
+  color: #a4262c;
+  padding: 12px;
+  border-left: 4px solid #a4262c;
+  background: #fde7e9;
+}

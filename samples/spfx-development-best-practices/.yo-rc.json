@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-best-practices",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "ProjectTracker",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "26.15.0",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "spg-best-practices",
+    "libraryId": "edccd2a4-5984-4b35-b9f5-8fa14e5ccfd9",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-best-practices description",
+    "skipFeatureDeployment": true
+  }
+}

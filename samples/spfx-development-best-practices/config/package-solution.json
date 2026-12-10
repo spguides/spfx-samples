@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-best-practices-client-side-solution",
+    "id": "edccd2a4-5984-4b35-b9f5-8fa14e5ccfd9",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "SPGuides",
+      "websiteUrl": "https://www.spguides.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Project Tracker web part that follows SPFx 1.24 best practices"
+      },
+      "longDescription": {
+        "default": "Project Tracker web part that follows SPFx 1.24 best practices"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-best-practices Feature",
+        "description": "The feature that activates elements of the spg-best-practices solution.",
+        "id": "e2fc36da-9c93-4c48-b32b-314d4594a37b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-best-practices.sppkg"
+  }
+}
