@@ -5,6 +5,7 @@ Each folder in `samples/` is a complete, tested SPFx solution for one tutorial.
 
 | Sample | Tutorial |
 |---|---|
+| [check-spfx-version](samples/check-spfx-version) | [How to Check SPFx Version (PowerShell script)](https://www.spguides.com/check-spfx-version/) |
 | [spfx-development-best-practices](samples/spfx-development-best-practices) | [SPFx Development Best Practices (SPFx 1.24 + Heft)](https://www.spguides.com/spfx-development-best-practices/) |
 | [spfx-calendar-web-part](samples/spfx-calendar-web-part) | [How to Create a Calendar Web Part in SPFx (FullCalendar + PnPjs)](https://www.spguides.com/spfx-calendar-web-part/) |
 | [spfx-react-web-part-lifecycle](samples/spfx-react-web-part-lifecycle) | [SPFx React Web Part Lifecycle (SPFx 1.24, React 18)](https://www.spguides.com/spfx-react-web-part-lifecycle/) |
