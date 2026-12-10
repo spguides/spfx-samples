@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-calendar-web-part",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "EventsCalendar",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "26.15.0",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "spg-calendar-web-part",
+    "libraryId": "d47564a3-ff3f-407c-9a8b-170c65e1d97c",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-calendar-web-part description",
+    "skipFeatureDeployment": true
+  }
+}

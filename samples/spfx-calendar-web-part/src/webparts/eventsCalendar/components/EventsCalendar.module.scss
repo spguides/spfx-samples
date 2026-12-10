@@ -1,0 +1,52 @@
+.eventsCalendar {
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+}
+
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 6px;
+}
+
+.details {
+  dt {
+    font-weight: 600;
+    margin-top: 16px;
+  }
+
+  dd {
+    margin: 4px 0 0;
+    display: flex;
+    align-items: center;
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-calendar-web-part-client-side-solution",
+    "id": "d47564a3-ff3f-407c-9a8b-170c65e1d97c",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-calendar-web-part description"
+      },
+      "longDescription": {
+        "default": "spg-calendar-web-part description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-calendar-web-part Feature",
+        "description": "The feature that activates elements of the spg-calendar-web-part solution.",
+        "id": "cf4be082-0fe3-4ba2-a7b7-c6e48e0ff652",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-calendar-web-part.sppkg"
+  }
+}
