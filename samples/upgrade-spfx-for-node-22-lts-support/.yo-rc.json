@@ -1,0 +1,25 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-node22-upgrade",
+    "environment": "spo",
+    "skipFeatureDeployment": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "OrderSummary",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.24.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.24.2",
+    "libraryName": "spg-node-22-upgrade",
+    "libraryId": "5aeed3b9-b180-425a-ac1c-efd65c7e6cb6",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-node22-upgrade description",
+    "isDomainIsolated": false,
+    "useGulp": false
+  }
+}

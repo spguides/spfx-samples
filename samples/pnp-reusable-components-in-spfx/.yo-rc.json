@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "spg-pnp-reusable-controls",
+    "environment": "spo",
+    "skipFeatureDeployment": false,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "PnpControlsDemo",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "26.15.0",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "spg-pnp-reusable-controls",
+    "libraryId": "dcce85f7-00fc-40f7-a5fa-0836686f7b6f",
+    "packageManager": "npm",
+    "solutionShortDescription": "spg-pnp-reusable-controls description"
+  }
+}

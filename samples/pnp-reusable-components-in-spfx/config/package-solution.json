@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spg-pnp-reusable-controls-client-side-solution",
+    "id": "dcce85f7-00fc-40f7-a5fa-0836686f7b6f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spg-pnp-reusable-controls description"
+      },
+      "longDescription": {
+        "default": "spg-pnp-reusable-controls description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spg-pnp-reusable-controls Feature",
+        "description": "The feature that activates elements of the spg-pnp-reusable-controls solution.",
+        "id": "6f9b4381-8931-4f91-913e-19a76636ef99",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spg-pnp-reusable-controls.sppkg"
+  }
+}

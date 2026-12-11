@@ -26,6 +26,9 @@ Each folder in `samples/` is a complete, tested SPFx solution for one tutorial.
 | [pnp-sp-presets-all-has-no-exported-member-sp](samples/pnp-sp-presets-all-has-no-exported-member-sp) | [@pnp/sp/presets/all Has No Exported Member 'sp' - Fix](https://www.spguides.com/pnp-sp-presets-all-has-no-exported-member-sp/) |
 | [spfx-application-customizer](samples/spfx-application-customizer) | [SPFx Application Customizer: Header and Footer Example](https://www.spguides.com/spfx-application-customizer/) |
 | [spfx-send-email-using-pnpjs](samples/spfx-send-email-using-pnpjs) | [Send Email in SPFx: Microsoft Graph sendMail and PnPjs](https://www.spguides.com/spfx-send-email-using-pnpjs/) |
+| [pnp-reusable-components-in-spfx](samples/pnp-reusable-components-in-spfx) | [PnP Reusable Controls in SPFx (PeoplePicker, ListItemPicker, Property Pane)](https://www.spguides.com/pnp-reusable-components-in-spfx/) |
+| [nvs-vs-nvm-spfx](samples/nvs-vs-nvm-spfx) | [NVS vs NVM for SPFx Development on Windows (Test-SpfxNode.ps1)](https://www.spguides.com/nvs-vs-nvm-spfx/) |
+| [upgrade-spfx-for-node-22-lts-support](samples/upgrade-spfx-for-node-22-lts-support) | [How to Upgrade SPFx for Node 22 LTS Support (SPFx 1.20 to 1.24.2)](https://www.spguides.com/upgrade-spfx-for-node-22-lts-support/) |
 
 More solutions (Power Apps, Power Automate, SPFx): [spguides.com/power-platform-spfx-solutions](https://www.spguides.com/power-platform-spfx-solutions/)
 
